@@ -1,0 +1,50 @@
+/* phim.css */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Animate fadeInUp */
+.animate-fadeInUp {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Line clamp 3 dòng */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+}
+
+/* Grid responsive */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+/* Hover card */
+.group:hover {
+  transform: scale(1.02);
+}
+
+/* Image */
+img {
+  border-radius: 0.75rem;
+  object-fit: cover;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Typography */
+p, h1, h2 {
+  margin: 0;
+}
